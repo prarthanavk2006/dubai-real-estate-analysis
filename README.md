@@ -1,4 +1,5 @@
-# Dubai Real Estate: Price Trends and Rental Yields
+# Dubai Real Estate
+[Dashboard](dashboard.png)
 
 ## Goal
 Find out how Dubai property prices changed from 2015 to March 2023,
